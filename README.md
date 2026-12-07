@@ -23,7 +23,7 @@ Every case study follows the same three sections:
 
 ## Before you share it — fill in the placeholders
 
-- [ ] Replace `your.email@example.com` everywhere (find & replace across all files)
+- [x] Email set to marc6675@mylaurier.ca
 - [ ] Replace `https://www.linkedin.com/in/your-profile` with your LinkedIn URL
 - [ ] Add `files/Antonio-Marchese-Resume.pdf`
 - [ ] Add a headshot and swap the portrait placeholder in `about.html`
