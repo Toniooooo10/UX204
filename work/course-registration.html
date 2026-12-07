@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laurier Course Registration Redesign — Antonio Marchese</title>
+  <meta name="description" content="Case study: redesigning the Find Classes page of Wilfrid Laurier's course registration site around a single Filters button.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="../index.html">Antonio Marchese<span>.</span></a>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html#work" aria-current="page">Work</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../resume.html">Resume</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="cs-hero">
+      <div class="narrow">
+        <p class="eyebrow">Case study · UI redesign (self-initiated)</p>
+        <h1>Laurier Course Registration Redesign</h1>
+        <p class="lead">What if picking a term and finding a class took one screen instead of a page full of form fields?</p>
+        <dl class="cs-meta">
+          <div><dt>Role</dt><dd>Solo designer</dd></div>
+          <div><dt>Type</dt><dd>Concept redesign</dd></div>
+          <div><dt>Date</dt><dd>November 2026</dd></div>
+          <div><dt>Tools</dt><dd>Figma</dd></div>
+        </dl>
+        <img class="cs-cover" src="../images/thumb-registration.svg" alt="Redesigned Find Classes screen with a search bar, a Filters button and selected filter chips" width="800" height="500">
+      </div>
+    </section>
+
+    <div class="narrow">
+      <section class="cs-section" aria-labelledby="s1">
+        <h2 id="s1"><span class="num">01</span> Context &amp; role</h2>
+        <p><strong>The problem.</strong> On Laurier's registration system, students first choose a term on a separate screen, then face a full page of fields (subject, campus, level and more) before they see a single class. Every registration starts with friction.</p>
+        <p><strong>My role.</strong> A self-initiated concept: I audited the existing page's structure and designed an alternative main page in Figma.</p>
+        <p><strong>Constraints.</strong> No access to real usage data, so the redesign keeps every existing filter. Nothing is removed, only reorganized.</p>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s2">
+        <h2 id="s2"><span class="num">02</span> Process &amp; artifacts</h2>
+        <h3>Audit of the current flow</h3>
+        <p>I mapped every click from "select term" to "submit registration" to see where students stall.</p>
+        <figure>
+          <div class="placeholder">Add image: annotated screenshot of the current Find Classes page</div>
+          <figcaption><strong>Current flow.</strong> <span class="todo">Add the click count you measured.</span></figcaption>
+        </figure>
+
+        <h3>Borrowing patterns students already know</h3>
+        <p>Food-delivery and travel apps handle dozens of filters behind one button with removable chips. Students use these apps daily, so the pattern needs no learning (Jakob's Law).</p>
+
+        <h3>The redesign</h3>
+        <p>Term selection moves onto the main page. Subject, campus, level and the rest fold into one <strong>Filters</strong> button; active choices show as chips that can be cleared in one tap. Results appear on the same screen.</p>
+        <figure>
+          <div class="placeholder">Add image: Figma before/after of the Find Classes page</div>
+          <figcaption><strong>Before / after.</strong> One Filters button replaces the full page of fields.</figcaption>
+        </figure>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s3">
+        <h2 id="s3"><span class="num">03</span> Outcome &amp; learnings</h2>
+        <p><strong>Outcome.</strong> A main page that cuts the steps from term selection to submitting registration. <span class="todo">Add before/after click counts.</span></p>
+        <p><strong>What I learned.</strong> Progressive disclosure works best when the defaults are smart: showing the current term and home campus as pre-set chips removes most decisions before the student starts.</p>
+        <p><strong>Next step.</strong> Test the prototype with 5 students against the current site, timing how long it takes to find and add one class.</p>
+      </section>
+
+      <nav class="next-project" aria-label="More projects">
+        <a href="ms5-website.html">← Previous: MS-5 Website</a>
+        <a href="retail-benchmark.html">Next: Retail Usability Benchmark →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Antonio Marchese · Brantford, Ontario</p>
+      <p><a href="mailto:your.email@example.com">your.email@example.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
