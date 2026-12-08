@@ -155,6 +155,7 @@ figure { margin: 1.75rem 0; }
 figure img, .placeholder {
   border-radius: 10px; border: 1px solid var(--line); background: #fff;
 }
+figure img.tall { max-width: 420px; margin-inline: auto; }
 figcaption { font-size: .9rem; color: var(--muted); margin-top: .6rem; }
 figcaption strong { color: var(--ink); }
 
