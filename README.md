@@ -26,7 +26,7 @@ Every case study follows the same three sections:
 - [x] Email set to marc6675@mylaurier.ca
 - [x] LinkedIn URL added
 - [x] Resume PDF added to `files/`
-- [ ] Add a headshot and swap the portrait placeholder in `about.html`
+- [x] Headshot added
 - [x] Case study images added
 - [x] All highlighted notes filled in
 - [x] Project thumbnails added
