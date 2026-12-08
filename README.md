@@ -24,13 +24,12 @@ Every case study follows the same three sections:
 ## Before you share it — fill in the placeholders
 
 - [x] Email set to marc6675@mylaurier.ca
-- [ ] Replace `https://www.linkedin.com/in/your-profile` with your LinkedIn URL
-- [ ] Add `files/Antonio-Marchese-Resume.pdf`
+- [x] LinkedIn URL added
+- [x] Resume PDF added to `files/`
 - [ ] Add a headshot and swap the portrait placeholder in `about.html`
-- [ ] Replace each striped `.placeholder` box with a real image:
-      `<img src="../images/your-image.png" alt="What the image shows">`
-- [ ] Fill every yellow highlighted note (`<span class="todo">…</span>`), then remove the span
-- [ ] Swap the SVG thumbnails in `images/` for real project screenshots (keep a 16:10 ratio)
+- [x] Case study images added
+- [x] All highlighted notes filled in
+- [x] Project thumbnails added
 
 ## Publish with GitHub Pages
 
